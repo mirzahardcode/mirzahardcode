@@ -1,7 +1,7 @@
 <div align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,45:1d4ed8,100:38bdf8&height=210&section=header&text=Mirza&fontSize=58&fontColor=ffffff&fontAlignY=35&desc=Student%20Developer%20%7C%20Android%20%7C%20Systems%20%7C%20AI%20Tinkering&descAlignY=57&descSize=14&animation=fadeIn"
-    alt="Mirza profile banner"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,45:1d4ed8,100:38bdf8&height=210&section=header&text=MirzaDev&fontSize=58&fontColor=ffffff&fontAlignY=35&desc=Student%20Developer%20%7C%20Android%20%7C%20Systems%20%7C%20AI%20Tinkering&descAlignY=57&descSize=14&animation=fadeIn"
+    alt="MirzaDev profile banner"
     width="100%"
   />
   <a href="https://git.io/typing-svg">
