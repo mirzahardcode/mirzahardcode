@@ -44,7 +44,7 @@ These are tools and languages I use or am actively learning — the list is a wo
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=kotlin,java,cpp,c,python,js,bash&theme=dark" alt="Kotlin, Java, C++, C, Python, JavaScript, Bash" />
+<img src="https://skillicons.dev/icons?i=kotlin,rust,java,cpp,c,python,js,bash&theme=dark" alt="Kotlin, Rust, Java, C++, C, Python, JavaScript, Bash" />
 
 **Android & Backend**
 
