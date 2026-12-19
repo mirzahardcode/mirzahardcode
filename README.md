@@ -29,13 +29,13 @@
 
 Hey, I'm **Mirza** — a student developer from Indonesia 🇮🇩 who likes figuring out how software works, from the UI people tap all the way down to the systems underneath it.
 
-- 🔭 Currently building and experimenting with **Android apps**.
-- 🔐 Exploring authentication flows, access control, APIs, and device binding.
-- 🧠 Interested in Android/Linux internals, developer tooling, and low-level computing.
-- 🔍 Exploring **reverse engineering**, app analysis, and binary inspection.
-- 🛡️ Learning **cybersecurity** and experimenting with security tools in controlled labs.
-- ⚙️ Learning **C/C++** and digging deeper into computer architecture and hardware.
-- 🐛 Still learning, still shipping, still collecting bugs like they're achievements.
+- Currently building and experimenting with **Android apps**.
+- Exploring authentication flows, access control, APIs, and device binding.
+- Interested in Android/Linux internals, developer tooling, and low-level computing.
+- Exploring **reverse engineering**, app analysis, and binary inspection.
+- Learning **cybersecurity** and experimenting with security tools in controlled labs.
+- Learning **C/C++** and digging deeper into computer architecture and hardware.
+- Still learning, still shipping, still collecting bugs like they're achievements.
 
 > *"Build it, understand it, improve it. Repeat."*
 
@@ -44,7 +44,6 @@ object MirzaDev {
     val role          = "Student Developer"
     val location      = "Indonesia 🇮🇩"
     val focus         = listOf("Android", "Native C/C++", "Reverse Engineering", "Cybersecurity")
-    val pinnedProject = "HIHUMODZ EXE"
     val motto         = "One commit closer to figuring it out."
 }
 ```
@@ -108,7 +107,7 @@ object MirzaDev {
 
 ---
 
-## 🚀 More Projects
+## More Projects
 
 <table>
   <tr>
@@ -136,37 +135,25 @@ object MirzaDev {
       <p><sub>Python · Reverse Engineering · Android</sub></p>
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🎨 <a href="https://github.com/mirzahardcode/AdminCenter-UI">AdminCenter UI</a></h3>
-      <p>UI-focused Kotlin project for the admin side of my app ecosystem.</p>
-      <p><sub>Kotlin · Android · UI</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🧬 <a href="https://github.com/mirzahardcode/dpauth">dpauth</a> &amp; <a href="https://github.com/mirzahardcode/Xperia-MSM8998-KernelSU-Next">KernelSU Next</a></h3>
-      <p>Low-level tinkering: Smali-based auth experiments and an <b>Xperia MSM8998 KernelSU-Next</b> kernel playground.</p>
-      <p><sub>Smali · Kernel · Android Internals</sub></p>
-    </td>
-  </tr>
 </table>
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 <div align="center">
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=kotlin,rust,java,cpp,c,python,js,bash&theme=dark" alt="Kotlin, Rust, Java, C++, C, Python, JavaScript, Bash" />
+<img src="https://skillicons.dev/icons?i=c,cpp,csharp,kotlin,rust,java,python,js,bash&theme=dark" alt="C, C++, C#, Kotlin, Rust, Java, Python, JavaScript, Bash" />
 
 **Android & Backend**
 
-<img src="https://skillicons.dev/icons?i=androidstudio,firebase,nodejs,express&theme=dark" alt="Android Studio, Firebase, Node.js, Express" />
+<img src="https://skillicons.dev/icons?i=androidstudio,firebase,vercel,nodejs,express&theme=dark" alt="Android Studio, Firebase, Vercel, Node.js, Express" />
 
 **Tools & Platforms**
 
-<img src="https://skillicons.dev/icons?i=git,github,linux,vercel,vscode,gradle,cmake&theme=dark" alt="Git, GitHub, Linux, Vercel, VS Code, Gradle, CMake" />
+<img src="https://skillicons.dev/icons?i=git,github,linux,android,windows,opencode,vercel,vscode,gradle,cmake&theme=dark" alt="Git, GitHub, Linux, Android, Windows, Opencode, Vercel, VS Code, Gradle, CMake" />
 
 **My AI Squad**
 
