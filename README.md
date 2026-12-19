@@ -145,7 +145,7 @@ object MirzaDev {
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=c,cpp,csharp,kotlin,rust,java,python,js,bash&theme=dark" alt="C, C++, C#, Kotlin, Rust, Java, Python, JavaScript, Bash" />
+<img src="https://skillicons.dev/icons?i=c,cpp,cs,kotlin,rust,java,python,js,bash&theme=dark" alt="C, C++, C#, Kotlin, Rust, Java, Python, JavaScript, Bash" />
 
 **Android & Backend**
 
@@ -153,12 +153,15 @@ object MirzaDev {
 
 **Tools & Platforms**
 
-<img src="https://skillicons.dev/icons?i=git,github,linux,android,windows,opencode,vercel,vscode,gradle,cmake&theme=dark" alt="Git, GitHub, Linux, Android, Windows, Opencode, Vercel, VS Code, Gradle, CMake" />
+<img src="https://skillicons.dev/icons?i=git,github,linux,windows,vercel,vscode,gradle,cmake&theme=dark" alt="Git, GitHub, Linux, Windows, Vercel, VS Code, Gradle, CMake" />
+<br />
+<img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android" />
+<img src="https://img.shields.io/badge/OpenCode-0f172a?style=for-the-badge&logo=opencode&logoColor=white" alt="OpenCode" />
 
 **My AI Squad**
 
 <a href="https://claude.ai"><img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" /></a>
-<a href="https://chatgpt.com"><img src="https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT" /></a>
+<a href="https://chatgpt.com"><img src="https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge&logoColor=white" alt="ChatGPT" /></a>
 <a href="https://gemini.google.com"><img src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" /></a>
 <a href="https://chat.deepseek.com"><img src="https://img.shields.io/badge/DeepSeek-4D6BFE?style=for-the-badge&logo=deepseek&logoColor=white" alt="DeepSeek" /></a>
 
@@ -204,15 +207,20 @@ object MirzaDev {
   />
   <br /><br />
   <img
-    src="https://github-profile-trophy.vercel.app/?username=mirzahardcode&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1"
-    alt="GitHub profile trophies"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mirzahardcode&theme=github_dark"
+    alt="GitHub profile summary"
     width="100%"
   />
   <br />
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=mirzahardcode&bg_color=0f172a&color=38bdf8&line=2563eb&point=38bdf8&area=true&area_color=1d4ed8&hide_border=true&title_color=38bdf8"
-    alt="GitHub activity graph"
-    width="100%"
+    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mirzahardcode&theme=github_dark"
+    alt="Repositories per language"
+    width="49%"
+  />
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mirzahardcode&theme=github_dark"
+    alt="Most commit language"
+    width="49%"
   />
 </div>
 
